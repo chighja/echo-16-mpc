@@ -1,0 +1,28 @@
+{
+  "name": "ECHO-16",
+  "manufacturer": "BIG1990",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "BEc6",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "ECHO-16",
+  "knobs": [
+    { "parameter": 3, "label": "Time" },
+    { "parameter": 4, "label": "Repeats" },
+    { "parameter": 7, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "Tweak" },
+    { "parameter": 6, "label": "Tweez" },
+    { "parameter": 0, "label": "Model" }
+  ],
+  "file32": "VST/echo16-arm32.so",
+  "file64": "VST/echo16-arm64.so",
+  "description": "ECHO-16: 15 delay models (tube, tape, multi-head, sweep, analog, digital, lo-res, dual, ping-pong, pitch, reverse, ducked, auto-volume). Time, Repeats, Tweak, Tweez and Mix controls, tempo sync.",
+  "author": "BIG1990",
+  "url": "",
+  "license": "MIT"
+}
